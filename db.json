@@ -1,0 +1,57 @@
+{
+  "resumeDatas": [
+    {
+      "id": "e568",
+      "fullName": "ANU S ",
+      "jobTitle": "MEARN STACK DEVELOPER",
+      "location": "TVM",
+      "email": "anu@gmail.com",
+      "phoneNumber": "988776742",
+      "gitHub": "github.com",
+      "linkedin": "linkedin.com",
+      "portfolio": "portfolio.com",
+      "courseName": "bsc maths",
+      "collegeName": "sn college",
+      "university": "Kerala university",
+      "yearofPassout": "2022",
+      "jobofWork": "Intern",
+      "companyName": "MNC",
+      "locationofWork": "TVM",
+      "durationofWork": "5 month",
+      "summary": "I'm passionated mearn stack developer.",
+      "skills": [
+        "React",
+        "Node",
+        "HTML",
+        "CSS",
+        "node"
+      ]
+    },
+    {
+      "id": "7c89",
+      "fullName": "krishna ",
+      "jobTitle": "REACT ",
+      "location": "tvm",
+      "email": "krishnasathyan2001@gmail.com",
+      "phoneNumber": "9867665",
+      "gitHub": "git",
+      "linkedin": "link",
+      "portfolio": "portfolio",
+      "courseName": "bsc maths",
+      "collegeName": "sn college",
+      "university": "kerala",
+      "yearofPassout": "2022",
+      "jobofWork": "intern",
+      "companyName": "msc",
+      "locationofWork": "tvm",
+      "durationofWork": "adddddddddddddddddddddd",
+      "summary": "htyuu hguiui",
+      "skills": [
+        "React",
+        "Node",
+        "Express",
+        "html"
+      ]
+    }
+  ]
+}
